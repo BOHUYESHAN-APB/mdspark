@@ -1,0 +1,117 @@
+.mdspark-document-surface code {
+  background: var(--mdspark-color-code-bg, #f5f5f5);
+  color: var(--mdspark-color-code-text, #222);
+  border-radius: var(--mdspark-inline-code-radius, 8px);
+  padding: 0.18rem 0.45rem;
+}
+
+.mdspark-document-surface .mdspark-code-shell,
+.mdspark-document-surface .mdspark-fence {
+  border: 1px solid var(--mdspark-color-border, #ddd);
+  border-radius: var(--mdspark-block-radius, 16px);
+  background: var(--mdspark-color-surface, #fafafa);
+  overflow: hidden;
+  box-shadow: var(--mdspark-block-shadow, none);
+}
+
+.mdspark-document-surface .mdspark-code-shell__header,
+.mdspark-document-surface .mdspark-fence-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--mdspark-code-shell-topbar, #f0f0f0);
+  border-bottom: 1px solid var(--mdspark-color-border, #ddd);
+}
+
+.mdspark-document-surface .mdspark-code-shell__traffic {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.mdspark-document-surface .mdspark-code-shell__traffic i {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: block;
+}
+
+.mdspark-document-surface .mdspark-code-shell__traffic i:nth-child(1) { background: var(--mdspark-code-shell-dot-red, #ff5f57); }
+.mdspark-document-surface .mdspark-code-shell__traffic i:nth-child(2) { background: var(--mdspark-code-shell-dot-yellow, #febc2e); }
+.mdspark-document-surface .mdspark-code-shell__traffic i:nth-child(3) { background: var(--mdspark-code-shell-dot-green, #28c840); }
+
+.mdspark-document-surface .mdspark-code-shell__title,
+.mdspark-document-surface .mdspark-fence-label {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mdspark-color-muted, #666);
+}
+
+.mdspark-document-surface .mdspark-code-shell pre,
+.mdspark-document-surface .mdspark-source-panel {
+  margin: 0;
+  padding: 18px;
+  overflow: auto;
+  background: var(--mdspark-color-code-bg, #111827);
+  color: var(--mdspark-color-code-text, #f8fafc);
+}
+
+.mdspark-document-surface .mdspark-code-shell pre code,
+.mdspark-document-surface .mdspark-source-panel code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.mdspark-document-surface .mdspark-diagram-panels {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.mdspark-document-surface .mdspark-render-panel {
+  padding: 20px;
+  background: var(--mdspark-color-background, #fff);
+}
+
+.mdspark-document-surface .mdspark-svg-stage,
+.mdspark-document-surface .mdspark-mermaid-target {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 120px;
+}
+
+.mdspark-document-surface .mdspark-toggle-btn {
+  border: 1px solid var(--mdspark-color-border, #ddd);
+  background: var(--mdspark-shell-button, #fff);
+  color: var(--mdspark-shell-button-text, #111);
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.mdspark-document-surface .mdspark-toggle-btn.is-active {
+  background: var(--mdspark-shell-accent, #2563eb);
+  color: var(--mdspark-shell-accent-contrast, #fff);
+  border-color: var(--mdspark-shell-accent, #2563eb);
+}
+
+.mdspark-document-surface .mdspark-diagram-block[data-render-mode="source"] .mdspark-render-panel {
+  display: none;
+}
+
+.mdspark-document-surface .mdspark-diagram-block[data-render-mode="rendered"] .mdspark-source-panel {
+  display: none;
+}
+
+.mdspark-document-surface .mdspark-diagram-block[data-render-mode="split"] .mdspark-diagram-panels {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+
+@media (max-width: 768px) {
+  .mdspark-document-surface .mdspark-diagram-block[data-render-mode="split"] .mdspark-diagram-panels {
+    grid-template-columns: 1fr;
+  }
+}

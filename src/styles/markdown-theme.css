@@ -1,0 +1,86 @@
+.mdspark-document-surface h1,
+.mdspark-document-surface h2,
+.mdspark-document-surface h3,
+.mdspark-document-surface h4,
+.mdspark-document-surface h5,
+.mdspark-document-surface h6 {
+  color: var(--mdspark-color-primary, #111);
+  line-height: 1.28;
+  margin: 1.8em 0 0.7em;
+}
+
+.mdspark-document-surface h1 {
+  font-size: 2.35rem;
+  letter-spacing: 0.01em;
+}
+
+.mdspark-document-surface h2 {
+  font-size: 1.95rem;
+}
+
+.mdspark-document-surface h3 {
+  font-size: 1.58rem;
+}
+
+.mdspark-document-surface h4 {
+  font-size: 1.28rem;
+}
+
+.mdspark-document-surface h5 {
+  font-size: 1.08rem;
+}
+
+.mdspark-document-surface h6 {
+  font-size: 0.95rem;
+  color: var(--mdspark-color-secondary, #444);
+}
+
+.mdspark-document-surface.has-heading-decoration h1::after,
+.mdspark-document-surface.has-heading-decoration h2::after,
+.mdspark-document-surface.has-heading-decoration h3::after {
+  content: '';
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  margin-top: 0.45em;
+  height: var(--mdspark-heading-decoration-height, 3px);
+  background: var(--mdspark-heading-decoration, linear-gradient(90deg, #111, transparent));
+  border-radius: 999px;
+}
+
+.mdspark-document-surface .mdspark-heading-decoration-line {
+  width: 100%;
+  max-width: 220px;
+  margin: -0.2rem 0 1rem;
+  height: var(--mdspark-heading-decoration-height, 3px);
+  background: var(--mdspark-heading-decoration, linear-gradient(90deg, #111, transparent));
+  border-radius: 999px;
+}
+
+.mdspark-document-surface p,
+.mdspark-document-surface li {
+  color: var(--mdspark-color-text, #181818);
+}
+
+.mdspark-document-surface ul,
+.mdspark-document-surface ol {
+  padding-left: 1.5rem;
+}
+
+.mdspark-document-surface li + li {
+  margin-top: 0.45rem;
+}
+
+.mdspark-document-surface .mdspark-formula-inline {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 0.1rem;
+}
+
+.mdspark-document-surface .mdspark-formula-block {
+  display: flex;
+  justify-content: center;
+  margin: 1.25rem 0;
+  overflow-x: auto;
+}

@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@400;600;700;900&display=swap');
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --mdspark-shell-bg: #f6f3ee;
+  --mdspark-shell-panel: #ffffff;
+  --mdspark-shell-panel-soft: #f8f6f2;
+  --mdspark-shell-text: #191714;
+  --mdspark-shell-muted: #6f6a62;
+  --mdspark-shell-border: #ddd6ca;
+  --mdspark-shell-button: #ffffff;
+  --mdspark-shell-button-hover: #efe8dc;
+  --mdspark-shell-button-active: #e1d4bf;
+  --mdspark-shell-button-text: #1c1813;
+  --mdspark-shell-accent: #8f5c2c;
+  --mdspark-shell-accent-strong: #6f441d;
+  --mdspark-shell-accent-contrast: #ffffff;
+
+  --mdspark-font-heading: 'Noto Serif SC', serif;
+  --mdspark-font-body: 'Noto Serif SC', serif;
+  --mdspark-font-code: 'JetBrains Mono', monospace;
+  --mdspark-font-weight-heading: 700;
+  --mdspark-font-weight-body: 400;
+  --mdspark-font-weight-code: 500;
+
+  background: var(--mdspark-shell-bg);
+  color: var(--mdspark-shell-text);
+}
+
+:root.mdspark-dark,
+body.mdspark-dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--mdspark-shell-bg);
+  color: var(--mdspark-shell-text);
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+#app {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}

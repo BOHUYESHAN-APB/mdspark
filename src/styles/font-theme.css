@@ -1,0 +1,25 @@
+.mdspark-document-surface {
+  font-family: var(--mdspark-font-body, 'Noto Sans SC', sans-serif);
+  font-weight: var(--mdspark-font-weight-body, 400);
+}
+
+.mdspark-document-surface h1,
+.mdspark-document-surface h2,
+.mdspark-document-surface h3,
+.mdspark-document-surface h4,
+.mdspark-document-surface h5,
+.mdspark-document-surface h6 {
+  font-family: var(--mdspark-font-heading, 'Noto Serif SC', serif);
+  font-weight: var(--mdspark-font-weight-heading, 700);
+}
+
+.mdspark-document-surface code,
+.mdspark-document-surface pre,
+.mdspark-document-surface .mdspark-code-shell__title,
+.mdspark-document-surface .mdspark-fence-label,
+.mdspark-document-surface .mdspark-source-panel code,
+.mdspark-document-surface .mdspark-code-shell pre code,
+.mdspark-document-surface .mdspark-formula-error {
+  font-family: var(--mdspark-font-code, 'JetBrains Mono', monospace);
+  font-weight: var(--mdspark-font-weight-code, 500);
+}

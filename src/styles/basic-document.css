@@ -1,0 +1,82 @@
+.mdspark-document-surface {
+  font-family: var(--mdspark-font-body, 'Noto Sans SC', sans-serif);
+  font-weight: var(--mdspark-font-weight-body, 400);
+  line-height: 1.9;
+  color: var(--mdspark-color-text, #181818);
+  background: var(--mdspark-color-background, #fff);
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px;
+  text-align: left;
+}
+
+.mdspark-document-surface * {
+  box-sizing: border-box;
+}
+
+.mdspark-document-surface p,
+.mdspark-document-surface ul,
+.mdspark-document-surface ol,
+.mdspark-document-surface blockquote,
+.mdspark-document-surface table,
+.mdspark-document-surface .mdspark-fence,
+.mdspark-document-surface .mdspark-code-shell {
+  margin: 0 0 1.15rem;
+}
+
+.mdspark-document-surface a {
+  color: var(--mdspark-color-accent, #2563eb);
+}
+
+.mdspark-document-surface img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: var(--mdspark-block-radius, 16px);
+  box-shadow: var(--mdspark-block-shadow, none);
+}
+
+.mdspark-document-surface blockquote {
+  border-left: 4px solid var(--mdspark-color-accent, #2563eb);
+  padding: 1rem 1rem 1rem 1.2rem;
+  background: var(--mdspark-color-surface, #f7f7f7);
+  border-radius: 0 var(--mdspark-block-radius, 16px) var(--mdspark-block-radius, 16px) 0;
+  color: var(--mdspark-color-muted, #666);
+}
+
+.mdspark-document-surface hr {
+  border: 0;
+  height: 1px;
+  background: var(--mdspark-color-border, #ddd);
+  margin: 2rem 0;
+}
+
+.mdspark-document-surface table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: var(--mdspark-block-radius, 16px);
+}
+
+.mdspark-document-surface th,
+.mdspark-document-surface td {
+  border: 1px solid var(--mdspark-color-border, #ddd);
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.mdspark-document-surface th {
+  background: var(--mdspark-color-surface, #f7f7f7);
+}
+
+.mdspark-document-surface .mdspark-render-error,
+.mdspark-document-surface .mdspark-formula-error {
+  color: #b91c1c;
+}
+
+@media (max-width: 768px) {
+  .mdspark-document-surface {
+    padding: 20px;
+  }
+}

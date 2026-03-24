@@ -1,0 +1,43 @@
+appId: com.mdspark.app
+productName: MDSpark
+artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+files:
+  - dist/**
+  - electron/**
+  - package.json
+
+directories:
+  buildResources: build
+  output: release
+
+asar: true
+
+extraMetadata:
+  main: electron/main.cjs
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+
+win:
+  target:
+    - target: nsis
+    - target: zip
+  executableName: MDSpark
+  artifactName: "${productName}-${version}-windows-${arch}.${ext}"
+
+linux:
+  category: Office
+  target:
+    - target: AppImage
+    - target: deb
+  maintainer: BOHUYESHAN-APB
+  synopsis: Desktop-first Markdown publishing and export tool.
+  description: Desktop-first Markdown publishing and export tool for WeChat, Zhihu, Bilibili and Juejin.
+  artifactName: "${productName}-${version}-linux-${arch}.${ext}"
+
+publish:
+  provider: github
+  releaseType: release

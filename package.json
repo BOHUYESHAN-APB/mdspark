@@ -1,0 +1,50 @@
+{
+  "name": "mdspark",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Desktop-first Markdown publishing and export tool for WeChat, Zhihu, Bilibili and Juejin.",
+  "license": "Apache-2.0",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "desktop": "concurrently -k \"npm:dev\" \"npm:electron\"",
+    "electron": "wait-on tcp:5173 && electron .",
+    "build": "vite build",
+    "build:web": "vite build",
+    "build:desktop": "vite build && electron-builder --config electron-builder.yml --publish never",
+    "dist:win": "vite build && electron-builder --config electron-builder.yml --win nsis zip --x64 --ia32 --arm64 --publish never",
+    "dist:linux": "vite build && electron-builder --config electron-builder.yml --linux AppImage deb --x64 --arm64 --publish never",
+    "dist:web": "vite build && mkdir -p release && tar -czf release/mdspark-web-dist.tar.gz dist",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.30",
+    "@tiptap/vue-3": "^2.1.13",
+    "@tiptap/starter-kit": "^2.1.13",
+    "@tiptap/extension-image": "^2.1.13",
+    "@tiptap/extension-link": "^2.1.13",
+    "@tiptap/extension-code-block-lowlight": "^2.1.13",
+    "@tiptap/extension-mathematics": "^2.1.13",
+    "@tiptap/extension-text-align": "^2.1.13",
+    "@tiptap/extension-placeholder": "^2.1.13",
+    "lowlight": "^3.1.0",
+    "katex": "^0.16.9",
+    "juice": "^11.0.0",
+    "markdown-it": "^14.0.0",
+    "dom-to-image-more": "^3.2.1",
+    "html2canvas": "^1.4.1",
+    "file-saver": "^2.0.5",
+    "docx": "^9.5.1",
+    "jszip": "^3.10.1",
+    "mermaid": "^10.6.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "concurrently": "^9.2.1",
+    "electron": "^37.7.1",
+    "electron-builder": "^26.0.12",
+    "vite": "^8.0.1",
+    "wait-on": "^8.0.5"
+  }
+}
